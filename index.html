@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialBoost AI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background: #007BFF;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        .btn-primary {
+            display: inline-block;
+            margin-top: 20px;
+            background: #ff6600;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        .benefits, .plans {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 20px;
+            width: 300px;
+            margin: 15px;
+            text-align: center;
+        }
+        .card h3 {
+            margin-top: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .benefits, .plans {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SocialBoost AI</h1>
+        <p>Contenido profesional para tus redes, creado con Inteligencia Artificial.</p>
+        <a href="#planes" class="btn-primary">Contratar Ahora</a>
+    </header>
+
+    <section class="container">
+        <h2>¿Por qué elegirnos?</h2>
+        <div class="benefits">
+            <div class="card">
+                <h3>✅ Publicaciones listas</h3>
+                <p>Diseños atractivos optimizados para vender.</p>
+            </div>
+            <div class="card">
+                <h3>✅ Ahorra tiempo</h3>
+                <p>Nos encargamos de todo el contenido por ti.</p>
+            </div>
+            <div class="card">
+                <h3>✅ Entrega rápida</h3>
+                <p>Recibe todo tu contenido en 48 horas.</p>
+            </div>
+        </div>
+
+        <h2 id="planes" style="margin-top:50px;">Planes y Precios</h2>
+        <div class="plans">
+            <div class="card">
+                <h3>Plan Básico - 50€</h3>
+                <p>✔ 10 publicaciones optimizadas<br>✔ Textos y hashtags incluidos<br>✔ Entrega en 48h</p>
+                <a href="#" class="btn-primary">Elegir Plan Básico</a>
+            </div>
+            <div class="card">
+                <h3>Plan Pro - 150€</h3>
+                <p>✔ 30 publicaciones optimizadas<br>✔ Calendario + hashtags<br>✔ Revisión incluida</p>
+                <a href="#" class="btn-primary">Elegir Plan Pro</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 SocialBoost AI | Contacto: tuemail@correo.com</p>
+    </footer>
+</body>
+</html>
